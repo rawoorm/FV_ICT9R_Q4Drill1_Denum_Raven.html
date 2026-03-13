@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Q4 Drill 1</title>
+</head>
+
+<body>
+
+<h1>Electricity Consumption Classifier</h1>
+
+<p>Enter your monthly electricity usage in kWh to see your electricity consumption category.</p>
+
+<input type="number" id="usage" placeholder="type here...">
+
+<button onclick="checkUsage()">Check</button>
+
+<script>
+
+function checkUsage(){
+
+var usage = Number(document.getElementById("usage").value);
+
+if (isNaN(usage) || usage < 0){
+alert("Please enter a valid electricity usage.");
+}
+
+else if (usage >= 0 && usage <= 100){
+alert("Lifeline Consumer – Discounted electricity rates.");
+}
+
+else if (usage >= 101 && usage <= 200){
+alert("Low Consumption – Normal residential rate.");
+}
+
+else if (usage >= 201 && usage <= 300){
+alert("Average Consumption – Typical electricity usage.");
+}
+
+else if (usage >= 301 && usage <= 500){
+alert("High Consumption – Higher electricity usage.");
+}
+
+else if (usage > 500){
+alert("Very High Consumption – Heavy electricity users.");
+}
+
+}
+
+</script>
+
+</body>
+</html>
